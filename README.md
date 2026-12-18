@@ -1,5 +1,9 @@
 # Academic Blue · 蓝白学术 PPT 视觉风格
 
+![FRL-Set 高级人工智能课程汇报封面，左侧为中英文标题，右侧为蓝色组织结构插图](examples/frl-set-cover.png)
+
+*封面实例 · 冯钤《FRL-Set》课程汇报。左侧用深蓝衬线标题建立层级，右侧让组织结构插图自然过渡到白底。校徽与署名仅用于展示原作。*
+
 用于 Codex 的 PowerPoint 视觉设计 Skill。把同一套视觉语言应用到不同课题，覆盖封面、章节导航、图表、论文流程图、数学公式和收束页。可单独给现有 PPT 换风格。
 
 **[查看视觉样张源文件](academic-blue-ppt/assets/gallery.html)** · [设计参数](academic-blue-ppt/assets/theme.json) · [排版规范](academic-blue-ppt/SKILL.md)

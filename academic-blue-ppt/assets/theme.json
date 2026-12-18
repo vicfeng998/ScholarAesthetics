@@ -1,0 +1,167 @@
+{
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "unit": "px",
+    "dpi": 96
+  },
+  "colors": {
+    "paper": "#FFFFFF",
+    "navy": "#073A78",
+    "blue": "#094B95",
+    "conclusion": "#06468E",
+    "ink": "#192D42",
+    "muted": "#4A657D",
+    "stroke": "#A6BDD9",
+    "pale": "#EFF5FC",
+    "rowA": "#EFF4FA",
+    "rowB": "#F7F9FC",
+    "mint": "#E0F3F0",
+    "teal": "#087F75",
+    "orange": "#BD4C2C",
+    "alert": "#B6292A",
+    "gold": "#FFE778"
+  },
+  "font": {
+    "zh": "Microsoft YaHei",
+    "latin": "Georgia",
+    "digits": "Arial",
+    "math": "Cambria Math"
+  },
+  "pt": {
+    "cover": 63,
+    "title": 26,
+    "chapter": 23,
+    "lead": 18,
+    "section": 17,
+    "body": 17,
+    "table": 16,
+    "equation": 22,
+    "finding": 18,
+    "page": 12,
+    "thanks": 64
+  },
+  "xywh": {
+    "chapter": [
+      36,
+      15,
+      53,
+      52
+    ],
+    "title": [
+      105,
+      10,
+      940,
+      61
+    ],
+    "logo": [
+      1054,
+      12,
+      188,
+      54
+    ],
+    "rule": [
+      36,
+      76,
+      1208,
+      3
+    ],
+    "lead": [
+      36,
+      93,
+      1208,
+      54
+    ],
+    "cue": [
+      36,
+      93,
+      148,
+      54
+    ],
+    "leadText": [
+      205,
+      92,
+      1022,
+      55
+    ],
+    "figure": [
+      36,
+      164,
+      1208,
+      435
+    ],
+    "finding": [
+      36,
+      623,
+      1208,
+      58
+    ],
+    "page": [
+      1170,
+      683,
+      72,
+      30
+    ],
+    "coverLogo": [
+      56,
+      43,
+      232,
+      67
+    ],
+    "coverArt": [
+      560,
+      0,
+      720,
+      720
+    ],
+    "closingLogo": [
+      515,
+      54,
+      250,
+      72
+    ],
+    "thanks": [
+      90,
+      157,
+      1100,
+      129
+    ],
+    "closingSubtitle": [
+      70,
+      293,
+      1140,
+      84
+    ],
+    "signature": [
+      471,
+      482,
+      338,
+      64
+    ]
+  },
+  "layouts": {
+    "pair": [
+      652,
+      18,
+      538
+    ],
+    "three": [
+      388,
+      22,
+      388,
+      22,
+      388
+    ],
+    "math": [
+      575,
+      20,
+      613
+    ],
+    "algorithm": [
+      709,
+      21,
+      478
+    ],
+    "panelHeadHeight": 45
+  }
+}

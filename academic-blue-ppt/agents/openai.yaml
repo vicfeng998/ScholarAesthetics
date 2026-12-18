@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Blue · 蓝白学术视觉"
+  short_description: "统一科研幻灯片的蓝白视觉风格、母版、图表、数学排版与封底"
+  default_prompt: "用 $academic-blue-ppt 为我的演示文稿统一蓝白学术视觉风格，保留原有结论、数据和备注。"

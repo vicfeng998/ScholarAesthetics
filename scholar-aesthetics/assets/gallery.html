@@ -1,0 +1,48 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><title>ScholarAesthetics · 视觉样张</title>
+<style>
+*{box-sizing:border-box}body{background:#dce5ef;margin:0;font:22px 'Microsoft YaHei',sans-serif;color:#192d42}
+section{background:white;margin:32px auto;width:1280px;height:720px;overflow:hidden;position:relative}
+header{position:absolute;top:10px;left:36px;width:1208px;height:69px;border-bottom:3px solid #094b95;color:#073a78;font-size:34px;line-height:61px;font-weight:bold}
+header b{display:inline-block;width:53px;line-height:52px;background:#094b95;color:white;text-align:center;border-radius:8px;margin-right:16px}
+aside{color:#073a78;font:bold 23px/60px Georgia;letter-spacing:0;float:right}
+summary{position:absolute;left:36px;top:93px;width:1208px;background:#eff5fc;font:bold 24px/54px 'Microsoft YaHei'}
+summary strong{display:inline-block;width:148px;background:#094b95;clip-path:polygon(0 0,87% 0,100% 50%,87% 100%,0 100%);color:white;text-align:center;padding-right:18px;margin-right:21px;font-size:22px}
+main{position:absolute;top:164px;left:36px;width:1208px;height:435px;display:grid;gap:20px;grid-template-columns:575px 613px}
+article{box-shadow:inset 0 0 0 1px #a6bdd9;text-align:center;overflow:hidden}
+h3,footer{margin:0;background:#094b95;color:white;font:bold 23px/45px 'Microsoft YaHei';text-align:center}
+footer{position:absolute;bottom:39px;left:36px;width:1208px;background:#06468e;font-size:24px;line-height:58px}
+em{font-style:normal;color:#ffe778}small{position:absolute;bottom:10px;right:39px;color:#073a78;font:bold 16px Arial}
+p{margin:26px 30px;line-height:1.6}table{width:91%;margin:26px auto;border-collapse:collapse;text-align:right}
+table{border-block:2px solid #073a78}td,th{padding:12px 21px;border:0}th{color:#073a78;border-bottom:1px solid #073a78}tr:last-child{color:#086c66;font-weight:bold}
+td:first-child,th:first-child{text-align:left}td:not(:first-child),span{font-family:Arial}
+math{font-size:42px;color:#073a78;margin:41px auto}h1{color:#073a78;font-size:84px;margin:0}
+figure svg{display:block}figure{margin:0;position:absolute;inset:0}label{display:block;font:bold 28px Georgia;letter-spacing:3px;color:#094b95}
+.cover,.last{padding:60px 52px;color:#073a78}
+.cover img,.last img{position:absolute;right:0;top:0;width:720px;height:720px}
+.cover h1{font:700 54px Georgia;margin:100px 0 20px}
+.last h1{font-size:46px;margin:87px 0 28px}
+.cover h2,.last h2{font-size:32px;line-height:1.5;width:495px}
+.cover p,.last p{margin:20px 0 0;width:490px;font-size:25px;font-weight:bold}
+.last h2{margin-top:85px}
+hr{width:75px;border:0;border-top:5px solid #094b95;margin:50px 0}
+article.paper{box-shadow:none}article.paper h3{background:white;color:#073a78}
+@media print{body{background:white}section{margin:0;break-after:page}@page{size:1280px 720px;margin:0}}
+</style>
+<section class="cover"><img src="opening.png" alt="冰面上的一只企鹅和特征图层"><label>ScholarAesthetics</label><h1>Object Counting</h1><h2>从单个目标到群体计数</h2><hr><p>如何衡量图像计数的误差？</p><p>计算机视觉　·　教学示例</p></section>
+<section><header><aside>ScholarAesthetics</aside><b>一</b>研究方法　怎样衡量计数误差？</header><summary><strong>评价指标</strong>将每张图的预测数量与实际数量相减，取差的绝对值</summary>
+<main><article><h3>平均绝对误差</h3><p>每张图像在平均值中的权重相同</p>
+<math display="block"><mi mathvariant="normal">MAE</mi><mo>=</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mo stretchy="false">|</mo><msub><mover><mi>y</mi><mo>^</mo></mover><mi>i</mi></msub><mo>−</mo><msub><mi>y</mi><mi>i</mi></msub><mo stretchy="false">|</mo></math>
+<p style="background:#eff5fc;padding:12px">取绝对值后，正负误差不会相互抵消</p></article>
+<article class="paper"><h3>表 1　三张图像的计数误差（示例）</h3><table><tr><th>图像</th><th>实际数量</th><th>预测数量</th><th>绝对误差</th></tr><tr><td>甲</td><td>4</td><td>3</td><td>1</td></tr><tr><td>乙</td><td>6</td><td>8</td><td>2</td></tr><tr><td>丙</td><td>5</td><td>5</td><td>0</td></tr><tr><td>平均</td><td>5.00</td><td>5.33</td><td>1</td></tr></table><b style="color:#087f75;font: bold 30px Arial">(1 + 2 + 0) ÷ 3 = 1</b></article></main>
+<footer>三张图像中，<em>图乙</em> 的绝对误差最大</footer><small>2</small></section>
+<section><header><aside>ScholarAesthetics</aside><b>二</b>结果比较　不同方法在哪些图像上产生偏差？</header><summary><strong>教学示例</strong>用相同的三张图像比较两种方法，纵轴表示绝对误差</summary>
+<main style="grid-template-columns:repeat(2,594px)"><article><h3>方法 A　原始估计</h3><svg class="chart" viewBox="0 0 594 365"></svg></article><article><h3>方法 B　调整后估计</h3><svg class="chart" viewBox="0 0 594 365"></svg></article></main>
+<footer>方法 B 降低了图乙的误差，但在 <em>图丙</em> 引入了新的偏差</footer><small>3</small></section>
+<section class="last"><img src="closing.png" alt="两只成年企鹅和一只幼鸟，背景有远处的企鹅"><label>ScholarAesthetics</label><h1>从一只企鹅到一群企鹅</h1><p>同样的平均绝对误差，可能对应不同的计数偏差。逐张比较，才能看出误差集中在哪里。</p><hr><h2>谢谢大家！</h2></section>
+<script>
+document.querySelectorAll('.chart').forEach((el,k)=>{
+let s='<g font-family="Arial,Microsoft YaHei" font-size="21" text-anchor="middle" fill="#192d42">';
+for(let i=0;i<4;i++){let y=290-i*80;s+='<path d="M60 '+y+' H550" stroke="#a6bdd9"/><text x="38" y="'+(y+6)+'">'+i+'</text>'}
+;(k?[1,1,1]:[1,2,0]).forEach((v,j)=>{const x=150+j*150;s+='<rect x="'+(x-35)+'" y="'+(290-v*80)+'" width="70" height="'+v*80+'" fill="'+(k?'#087f75':'#094b95')+'"/><text x="'+x+'" y="'+(278-v*80)+'">'+v+'</text><text x="'+x+'" y="329">'+'甲乙丙'[j]+'</text>'});el.innerHTML=s+'</g>'})
+function fit(){document.querySelectorAll('section').forEach(s=>s.style.zoom=Math.min(1,(innerWidth-24)/1280))}fit();onresize=fit
+</script></html>

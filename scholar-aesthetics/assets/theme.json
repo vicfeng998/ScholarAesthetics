@@ -1,0 +1,271 @@
+{
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "unit": "px",
+    "dpi": 96
+  },
+  "colors": {
+    "paper": "#FFFFFF",
+    "navy": "#073A78",
+    "blue": "#094B95",
+    "conclusion": "#06468E",
+    "ink": "#192D42",
+    "muted": "#4A657D",
+    "stroke": "#A6BDD9",
+    "pale": "#EFF5FC",
+    "rowA": "#EFF4FA",
+    "rowB": "#F7F9FC",
+    "mint": "#E0F3F0",
+    "teal": "#087F75",
+    "orange": "#BD4C2C",
+    "alert": "#B6292A",
+    "gold": "#FFE778"
+  },
+  "colorRoles": {
+    "paper": "页面底色",
+    "navy": "标题",
+    "blue": "章号、栏头与主系列",
+    "conclusion": "结论带底色",
+    "ink": "正文",
+    "muted": "兼容旧模板，不用于页脚说明",
+    "stroke": "边框和网格线",
+    "pale": "引导底色",
+    "rowA": "仅旧模板条带色 A",
+    "rowB": "仅旧模板条带色 B",
+    "mint": "矩阵或有语义的图形底色",
+    "teal": "重点系列与结果",
+    "orange": "对照系列",
+    "alert": "警示",
+    "gold": "深底强调字",
+    "rule": "分隔线，默认沿用 blue",
+    "link": "超链接，默认沿用 navy",
+    "onPrimary": "深底文字，默认白色",
+    "closing": "仅中轴版的可选背景色"
+  },
+  "paletteExamples": {
+    "forestCream": {
+      "paper": "#FAF8F1",
+      "navy": "#113D30",
+      "blue": "#235840",
+      "conclusion": "#113D30",
+      "ink": "#213A30",
+      "muted": "#496457",
+      "stroke": "#D7DCCF",
+      "pale": "#EDE8D8",
+      "rowA": "#EAEFE6",
+      "rowB": "#F7F5ED",
+      "mint": "#D9E9DD",
+      "teal": "#186648",
+      "orange": "#A14C27",
+      "alert": "#973D29",
+      "gold": "#F7D18C",
+      "rule": "#B48846",
+      "onPrimary": "#FFFCF2",
+      "link": "#235840",
+      "closing": "#E1EBDD"
+    }
+  },
+  "font": {
+    "zh": "Microsoft YaHei",
+    "latin": "Georgia",
+    "digits": "Arial",
+    "math": "Cambria Math"
+  },
+  "pt": {
+    "cover": 63,
+    "title": 26,
+    "chapter": 23,
+    "lead": 18,
+    "section": 17,
+    "body": 17,
+    "table": 16,
+    "equation": 22,
+    "finding": 18,
+    "page": 12,
+    "thanks": 64
+  },
+  "xywh": {
+    "chapter": [
+      36,
+      15,
+      53,
+      52
+    ],
+    "title": [
+      105,
+      10,
+      940,
+      61
+    ],
+    "logo": [
+      1054,
+      12,
+      188,
+      54
+    ],
+    "rule": [
+      36,
+      76,
+      1208,
+      3
+    ],
+    "lead": [
+      36,
+      93,
+      1208,
+      54
+    ],
+    "cue": [
+      36,
+      93,
+      148,
+      54
+    ],
+    "leadText": [
+      205,
+      92,
+      1022,
+      55
+    ],
+    "figure": [
+      36,
+      164,
+      1208,
+      435
+    ],
+    "finding": [
+      36,
+      623,
+      1208,
+      58
+    ],
+    "page": [
+      1170,
+      683,
+      72,
+      30
+    ],
+    "coverLogo": [
+      56,
+      43,
+      232,
+      67
+    ],
+    "coverArt": [
+      560,
+      0,
+      720,
+      720
+    ],
+    "closingLogo": [
+      515,
+      54,
+      250,
+      72
+    ],
+    "thanks": [
+      90,
+      157,
+      1100,
+      129
+    ],
+    "closingSubtitle": [
+      70,
+      293,
+      1140,
+      84
+    ],
+    "signature": [
+      471,
+      482,
+      338,
+      64
+    ]
+  },
+  "layouts": {
+    "pair": [
+      652,
+      18,
+      538
+    ],
+    "three": [
+      388,
+      22,
+      388,
+      22,
+      388
+    ],
+    "math": [
+      575,
+      20,
+      613
+    ],
+    "algorithm": [
+      709,
+      21,
+      478
+    ],
+    "panelHeadHeight": 45
+  },
+  "academicTable": {
+    "style": "three-line",
+    "native": true,
+    "rulePt": {
+      "top": 1.5,
+      "headerBottom": 0.8,
+      "bottom": 1.5
+    },
+    "verticalRules": false,
+    "bandedRows": false,
+    "headerFill": "paper",
+    "bodyFill": "paper",
+    "headerText": "navy",
+    "ruleColor": "navy",
+    "numberAlignment": "right",
+    "emphasis": "bold"
+  },
+  "illustratedClosing": {
+    "art": [
+      560,
+      0,
+      720,
+      720
+    ],
+    "logo": [
+      54,
+      39,
+      222,
+      65
+    ],
+    "title": [
+      52,
+      160,
+      502,
+      72
+    ],
+    "summary": [
+      55,
+      259,
+      500,
+      210
+    ],
+    "thanks": [
+      52,
+      543,
+      495,
+      76
+    ],
+    "signature": [
+      55,
+      631,
+      500,
+      45
+    ]
+  },
+  "defaults": {
+    "closing": "paired-scientific-art",
+    "grayMicroCaptions": false,
+    "table": "academicTable"
+  }
+}

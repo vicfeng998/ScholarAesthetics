@@ -18,9 +18,9 @@ td:first-child,th:first-child{text-align:left}td:not(:first-child),span{font-fam
 math{font-size:42px;color:#073a78;margin:41px auto}h1{color:#073a78;font-size:84px;margin:0}
 figure svg{display:block}figure{margin:0;position:absolute;inset:0}label{display:block;font:bold 28px Georgia;letter-spacing:3px;color:#094b95}
 .cover,.last{padding:60px 52px;color:#073a78}
-.cover img,.last img{position:absolute;right:0;top:0;width:720px;height:720px}
+.cover img,.last img{position:absolute;right:0;top:0;width:720px;height:720px;mask-image:linear-gradient(to right,transparent 6%,rgba(0,0,0,.10) 13%,rgba(0,0,0,.50) 24%,rgba(0,0,0,.89) 35%,black 42%)}
 .cover h1{font:700 54px Georgia;margin:100px 0 20px}
-.last h1{font-size:46px;margin:87px 0 28px}
+.last h1{font-size:70px;margin:105px 0 24px}.last h2{font-size:33px;margin:0!important}.last hr{width:190px;margin:48px 0}.last p{font-weight:normal}
 .cover h2,.last h2{font-size:32px;line-height:1.5;width:495px}
 .cover p,.last p{margin:20px 0 0;width:490px;font-size:25px;font-weight:bold}
 .last h2{margin-top:85px}
@@ -38,7 +38,7 @@ article.paper{box-shadow:none}article.paper h3{background:white;color:#073a78}
 <section><header><aside>ScholarAesthetics</aside><b>二</b>结果比较　不同方法在哪些图像上产生偏差？</header><summary><strong>教学示例</strong>用相同的三张图像比较两种方法，纵轴表示绝对误差</summary>
 <main style="grid-template-columns:repeat(2,594px)"><article><h3>方法 A　原始估计</h3><svg class="chart" viewBox="0 0 594 365"></svg></article><article><h3>方法 B　调整后估计</h3><svg class="chart" viewBox="0 0 594 365"></svg></article></main>
 <footer>方法 B 降低了图乙的误差，但在 <em>图丙</em> 引入了新的偏差</footer><small>3</small></section>
-<section class="last"><img src="closing.png" alt="两只成年企鹅和一只幼鸟，背景有远处的企鹅"><label>ScholarAesthetics</label><h1>从一只企鹅到一群企鹅</h1><p>同样的平均绝对误差，可能对应不同的计数偏差。逐张比较，才能看出误差集中在哪里。</p><hr><h2>谢谢大家！</h2></section>
+<section class="last"><img src="closing.png" alt="两只成年企鹅和一只幼鸟，背景有远处的企鹅"><label>ScholarAesthetics</label><h1>谢谢大家</h1><h2>敬请各位老师、同学批评指正</h2><hr><p>计算机视觉　/　教学示例</p></section>
 <script>
 document.querySelectorAll('.chart').forEach((el,k)=>{
 let s='<g font-family="Arial,Microsoft YaHei" font-size="21" text-anchor="middle" fill="#192d42">';

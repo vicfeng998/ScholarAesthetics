@@ -266,6 +266,25 @@
   "defaults": {
     "closing": "paired-scientific-art",
     "grayMicroCaptions": false,
-    "table": "academicTable"
+    "table": "academicTable",
+    "palette": "blue-white",
+    "topicOverrides": {
+      "plant-science": "forestCream",
+      "forest-ecology": "forestCream"
+    }
+  },
+  "artFade": {
+    "axis": "left-to-right",
+    "transparentThrough": 0.06,
+    "fullOpacityAt": 0.42,
+    "easing": "smoothstep",
+    "multiplyExistingAlpha": true
+  },
+  "closingCopy": {
+    "zh": {
+      "title": "谢谢大家",
+      "subtitle": "敬请各位老师、同学批评指正",
+      "metadata": "按实际填写课程或场合、组别及汇报人"
+    }
   }
 }
